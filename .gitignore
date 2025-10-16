@@ -1,0 +1,105 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Uploads and test data
+uploads/
+*.zip
+
+# Environment variables
+config.env
+
+# Build outputs
+client/build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Test files
+*.test.md
+*_test.md
+*_documentation_test.md
+*_enhanced_documentation.md
+*_function_documentation.md
+*_improved_documentation.md
+*_workflow_diagram.md
+*_visual_diagram.md
+*_single_file_test.md
+*_clean_documentation_test.md
+*_architecture_test_documentation.md
+*_advanced-features.md
+*_sample_enhanced_documentation.md
+*_sample_improved_documentation.md
+*_sample_workflow_diagram.md
+*_visual_diagram_example.md
+*_workflow_diagram_test.md
+*_simple_documentation_test.md
+*_single_file_documentation.md
+*_single_file_test.md
+*_test_docs.zip
+*_final_test_docs.zip
+*_test_visual_diagram.png
+*_visual_diagram_test.png
+*_image.png
+*_test-repo/
+
+# Server files (keep only the main one)
+enhanced-server.js
+final-server.js
+multi-repo-server.js
+repo-aware-server.js
+test-server.js
+server.js
+
+# Routes and services (not used in main server)
+routes/
+services/
